@@ -1,0 +1,20 @@
+package introduction;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.firefox.FirefoxDriver;
+
+public class selenium1 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+		
+		WebDriver driver = new FirefoxDriver();
+
+		driver.get("https://google.com");
+		driver.get("https://rahulshettyacademy.com/#/index");
+		System.out.println(driver.getTitle());
+		System.out.println(driver.getCurrentUrl());
+	}
+
+}

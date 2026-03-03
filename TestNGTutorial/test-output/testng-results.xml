@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="9" passed="9" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-11T17:16:16 IST" name="LD" finished-at="2026-02-11T17:16:16 IST" duration-ms="182">
+    <groups>
+    </groups>
+    <test started-at="2026-02-11T17:16:16 IST" name="PA" finished-at="2026-02-11T17:16:16 IST" duration-ms="73">
+      <class name="test.day2">
+        <test-method is-config="true" signature="xyz()[pri:0, instance:test.day2@5c6648b0]" started-at="2026-02-11T17:16:16 IST" name="xyz" finished-at="2026-02-11T17:16:16 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- xyz -->
+        <test-method signature="Seconddemo()[pri:0, instance:test.day2@5c6648b0]" started-at="2026-02-11T17:16:16 IST" name="Seconddemo" finished-at="2026-02-11T17:16:16 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Seconddemo -->
+        <test-method signature="day2demo1()[pri:0, instance:test.day2@5c6648b0]" started-at="2026-02-11T17:16:16 IST" name="day2demo1" finished-at="2026-02-11T17:16:16 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- day2demo1 -->
+        <test-method is-config="true" signature="lastone()[pri:0, instance:test.day2@5c6648b0]" started-at="2026-02-11T17:16:16 IST" name="lastone" finished-at="2026-02-11T17:16:16 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lastone -->
+      </class> <!-- test.day2 -->
+      <class name="test.day1">
+        <test-method signature="demo(java.lang.String)[pri:0, instance:test.day1@2a65fe7c]" started-at="2026-02-11T17:16:16 IST" name="demo" finished-at="2026-02-11T17:16:16 IST" duration-ms="8" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[PA.com]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- demo -->
+        <test-method signature="demoday2()[pri:0, instance:test.day1@2a65fe7c]" started-at="2026-02-11T17:16:16 IST" name="demoday2" finished-at="2026-02-11T17:16:16 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- demoday2 -->
+      </class> <!-- test.day1 -->
+    </test> <!-- PA -->
+    <test started-at="2026-02-11T17:16:16 IST" name="CARPA" finished-at="2026-02-11T17:16:16 IST" duration-ms="17">
+      <class name="test.day3">
+        <test-method is-config="true" signature="beforeS()[pri:0, instance:test.day3@7586beff]" started-at="2026-02-11T17:16:16 IST" name="beforeS" finished-at="2026-02-11T17:16:16 IST" duration-ms="13" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeS -->
+        <test-method signature="apilogincarloan()[pri:0, instance:test.day3@7586beff]" started-at="2026-02-11T17:16:16 IST" name="apilogincarloan" finished-at="2026-02-11T17:16:16 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- apilogincarloan -->
+        <test-method signature="login(java.lang.String)[pri:0, instance:test.day3@7586beff]" started-at="2026-02-11T17:16:16 IST" name="login" finished-at="2026-02-11T17:16:16 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[CARPA.com]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="mobileScreenlogin()[pri:0, instance:test.day3@7586beff]" started-at="2026-02-11T17:16:16 IST" name="mobileScreenlogin" finished-at="2026-02-11T17:16:16 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mobileScreenlogin -->
+        <test-method signature="mobilekey()[pri:0, instance:test.day3@7586beff]" started-at="2026-02-11T17:16:16 IST" name="mobilekey" finished-at="2026-02-11T17:16:16 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mobilekey -->
+        <test-method signature="mobilelogin()[pri:0, instance:test.day3@7586beff]" started-at="2026-02-11T17:16:16 IST" name="mobilelogin" finished-at="2026-02-11T17:16:16 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mobilelogin -->
+      </class> <!-- test.day3 -->
+      <class name="test.day1">
+        <test-method is-config="true" signature="day1Seconddemo()[pri:0, instance:test.day1@2a65fe7c]" started-at="2026-02-11T17:16:16 IST" name="day1Seconddemo" finished-at="2026-02-11T17:16:16 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- day1Seconddemo -->
+      </class> <!-- test.day1 -->
+    </test> <!-- CARPA -->
+  </suite> <!-- LD -->
+</testng-results>
